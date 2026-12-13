@@ -1,0 +1,78 @@
+﻿{
+    "ResourceGroupName":  "mate-azure-task-5",
+    "ManagedBy":  null,
+    "ManagedByExtended":  [
+
+                          ],
+    "Sku":  {
+                "Name":  "Premium_LRS",
+                "Tier":  "Premium"
+            },
+    "Zones":  null,
+    "TimeCreated":  "\/Date(1796937290092)\/",
+    "OsType":  null,
+    "HyperVGeneration":  null,
+    "CreationData":  {
+                         "CreateOption":  "Restore",
+                         "StorageAccountId":  null,
+                         "ImageReference":  null,
+                         "GalleryImageReference":  null,
+                         "SourceUri":  null,
+                         "SourceResourceId":  "/subscriptions/0a4c7720-f6d6-4b9a-8aad-4e7a73f6d9d9/resourceGroups/mate-azure-task-5/providers/Microsoft.Compute/disks/mate-ubuntu-data-disk-ASRReplica/bookmark/453ce694-70e1-40fc-8fc4-97c2b61d47ab",
+                         "SourceUniqueId":  null,
+                         "UploadSizeBytes":  null,
+                         "LogicalSectorSize":  null,
+                         "SecurityDataUri":  null,
+                         "SecurityMetadataUri":  null,
+                         "PerformancePlus":  null,
+                         "ElasticSanResourceId":  null,
+                         "ProvisionedBandwidthCopySpeed":  null,
+                         "InstantAccessDurationMinutes":  null
+                     },
+    "DiskSizeGB":  64,
+    "DiskSizeBytes":  68719476736,
+    "UniqueId":  "6a3e725a-b8ec-479d-b339-40d608b5bc31",
+    "EncryptionSettingsCollection":  null,
+    "ProvisioningState":  "Succeeded",
+    "DiskIOPSReadWrite":  240,
+    "DiskMBpsReadWrite":  50,
+    "DiskIOPSReadOnly":  null,
+    "DiskMBpsReadOnly":  null,
+    "DiskState":  "Unattached",
+    "Encryption":  {
+                       "DiskEncryptionSetId":  null,
+                       "Type":  "EncryptionAtRestWithPlatformKey"
+                   },
+    "MaxShares":  null,
+    "ShareInfo":  [
+
+                  ],
+    "Id":  "/subscriptions/0a4c7720-f6d6-4b9a-8aad-4e7a73f6d9d9/resourceGroups/mate-azure-task-5/providers/Microsoft.Compute/disks/mate-ubuntu-data-disk",
+    "Name":  "mate-ubuntu-data-disk",
+    "Type":  "Microsoft.Compute/disks",
+    "Location":  "southeastasia3",
+    "ExtendedLocation":  null,
+    "Tags":  {
+                 "ASR-FODisk":  "Created by Azure Site Recovery."
+             },
+    "NetworkAccessPolicy":  "AllowAll",
+    "DiskAccessId":  null,
+    "Tier":  "P6",
+    "BurstingEnabled":  null,
+    "PurchasePlan":  null,
+    "SupportsHibernation":  null,
+    "SecurityProfile":  null,
+    "PublicNetworkAccess":  "Enabled",
+    "SupportedCapabilities":  {
+                                  "DiskControllerTypes":  "SCSI, NVMe",
+                                  "AcceleratedNetwork":  null,
+                                  "Architecture":  null,
+                                  "SupportedSecurityOption":  null
+                              },
+    "DataAccessAuthMode":  null,
+    "CompletionPercent":  null,
+    "OptimizedForFrequentAttach":  null,
+    "AvailabilityPolicy":  null,
+    "SecurityDataUri":  null,
+    "SecurityMetadataUri":  null
+}
