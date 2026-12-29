@@ -1,0 +1,76 @@
+[
+  {
+    "ResourceGroupName": "mate-azure-task-5",
+    "ManagedBy": null,
+    "ManagedByExtended": [],
+    "Sku": {
+      "Name": "Premium_LRS",
+      "Tier": "Premium"
+    },
+    "Zones": null,
+    "TimeCreated": "2026-12-26T19:52:10.9939301Z",
+    "OsType": null,
+    "HyperVGeneration": null,
+    "CreationData": {
+      "CreateOption": "Restore",
+      "StorageAccountId": null,
+      "ImageReference": null,
+      "GalleryImageReference": null,
+      "SourceUri": null,
+      "SourceResourceId": "/subscriptions/cedf698a-b436-4412-b398-6a1935287d92/resourceGroups/mate-azure-task-5/providers/Microsoft.Compute/disks/todoapp-data-disk-ASRReplica/bookmark/9fbfa725-fd5e-4422-a6f8-93d9d8e8181b",
+      "SourceUniqueId": null,
+      "UploadSizeBytes": null,
+      "LogicalSectorSize": null,
+      "SecurityDataUri": null,
+      "SecurityMetadataUri": null,
+      "PerformancePlus": null,
+      "ElasticSanResourceId": null,
+      "ProvisionedBandwidthCopySpeed": null,
+      "InstantAccessDurationMinutes": null
+    },
+    "DiskSizeGB": 64,
+    "DiskSizeBytes": 68719476736,
+    "UniqueId": "34d28c13-8984-4da6-92b0-5e26c72223a8",
+    "EncryptionSettingsCollection": null,
+    "ProvisioningState": "Succeeded",
+    "DiskIOPSReadWrite": 240,
+    "DiskMBpsReadWrite": 50,
+    "DiskIOPSReadOnly": null,
+    "DiskMBpsReadOnly": null,
+    "DiskState": "Unattached",
+    "Encryption": {
+      "DiskEncryptionSetId": null,
+      "Type": "EncryptionAtRestWithPlatformKey"
+    },
+    "MaxShares": null,
+    "ShareInfo": [],
+    "Id": "/subscriptions/cedf698a-b436-4412-b398-6a1935287d92/resourceGroups/mate-azure-task-5/providers/Microsoft.Compute/disks/todoapp-data-disk",
+    "Name": "todoapp-data-disk",
+    "Type": "Microsoft.Compute/disks",
+    "Location": "indiasouthcentral",
+    "ExtendedLocation": null,
+    "Tags": {
+      "ASR-FODisk": "Created by Azure Site Recovery."
+    },
+    "NetworkAccessPolicy": "AllowAll",
+    "DiskAccessId": null,
+    "Tier": "P6",
+    "BurstingEnabled": null,
+    "PurchasePlan": null,
+    "SupportsHibernation": null,
+    "SecurityProfile": null,
+    "PublicNetworkAccess": "Enabled",
+    "SupportedCapabilities": {
+      "DiskControllerTypes": "SCSI, NVMe",
+      "AcceleratedNetwork": null,
+      "Architecture": null,
+      "SupportedSecurityOption": null
+    },
+    "DataAccessAuthMode": null,
+    "CompletionPercent": null,
+    "OptimizedForFrequentAttach": null,
+    "AvailabilityPolicy": null,
+    "SecurityDataUri": null,
+    "SecurityMetadataUri": null
+  }
+]
